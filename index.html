@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shigoto Japan : Partner Kerjamu di Perusahaan Jepang</title>
+  <meta
+    name="description"
+    content="Persiapan kerja di perusahaan Jepang menjadi lebih efisien. Akses database kosakata teknis dari berbagai industri, strategi interview kerja, email bisnis 101, etika bisnis, dan loker Jepang pilihan."
+  />
+  <meta property="og:title" content="Shigoto Japan : Partner Kerjamu di Perusahaan Jepang" />
+  <meta
+    property="og:description"
+    content="Pelajari kosakata teknis, cara interview kerja, email bisnis 101, dan referensi belajar dari pengalaman profesional berbagai bidang di perusahaan Jepang."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='7' fill='%23C42029'/%3E%3Cpath d='M12.5 9.5L9.5 18.5M11.6 14.5V26.5M16.5 15.5H26.5M21.5 10V25M15.5 25H27' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <!-- ======================================================================
+       Header Navigation
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#handbook" class="brand" id="brand-logo-link" data-nav-view="handbook" aria-label="Shigoto Japan Beranda">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="7" fill="#C42029" />
+          <path d="M12.5 9.5L9.5 18.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M11.6 14.5V26.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M16.5 15.5H26.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M21.5 10V25" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M15.5 25H27" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Shigoto Japan</span>
+          <span class="brand-sub">仕事ジャパン · Handbook</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <button type="button" class="nav-link active" id="nav-handbook" data-nav-view="handbook">
+          Handbook
+        </button>
+        <a href="#kamus-section" class="nav-link" id="nav-kamus" data-scroll-target="kamus-section">
+          Kamus
+        </a>
+        <a href="#harga-section" class="nav-link" id="nav-harga" data-scroll-target="harga-section">
+          Harga
+        </a>
+        <a href="#faq-section" class="nav-link" id="nav-faq" data-scroll-target="faq-section">
+          FAQ
+        </a>
+        <button type="button" class="nav-link" id="nav-loker" data-nav-view="loker">
+          Loker Jepang
+          <span class="badge-mini">New</span>
+        </button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-nav-sample" data-open-modal="sample">
+          Coba Sample
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-nav-buy" data-open-checkout="premium">
+          Beli Akses
+        </button>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-links">
+      <button type="button" id="m-nav-handbook" data-nav-view="handbook">Handbook</button>
+      <a href="#kamus-section" id="m-nav-kamus" data-scroll-target="kamus-section">Kamus Terminologi</a>
+      <a href="#harga-section" id="m-nav-harga" data-scroll-target="harga-section">Harga &amp; Akses</a>
+      <a href="#faq-section" id="m-nav-faq" data-scroll-target="faq-section">FAQ</a>
+      <button type="button" id="m-nav-loker" data-nav-view="loker">
+        <span>Loker Jepang</span>
+        <span class="badge-mini">New</span>
+      </button>
+    </div>
+    <div class="mobile-drawer-actions">
+      <button type="button" class="btn btn-secondary btn-sm" id="m-btn-sample" data-open-modal="sample">Coba Sample</button>
+      <button type="button" class="btn btn-primary btn-sm" id="m-btn-buy" data-open-checkout="premium">Beli Akses</button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       VIEW 1: HANDBOOK (HOME)
+       ====================================================================== -->
+  <main id="view-handbook" class="view-panel active">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            Partner Kerjamu di Perusahaan Jepang
+            <span class="eyebrow-jp">仕事の手引き</span>
+          </div>
+          <h1 class="hero-title">
+            Persiapan Kerja di Perusahaan Jepang Menjadi Lebih Efisien
+          </h1>
+          <p class="hero-desc">
+            Akses database kosakata teknis sehari-hari dari berbagai industri, strategi interview kerja, email bisnis 101, etika bisnis, dan referensi belajar lainnya untuk mendukung karirmu. Beli akses premium untuk dapatkan update materi, selamanya.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" id="hero-btn-buy" data-open-checkout="premium">
+              Beli Akses Ebook
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+            <button type="button" class="btn btn-secondary" id="hero-btn-sample" data-scroll-target="kamus-section">
+              Lihat Preview Kamus
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-stat-line">
+              <span class="hanko-dot" aria-hidden="true">実</span>
+              <span>Diakses <strong>250+ pengguna</strong> dari berbagai bidang industri di Indonesia – Jepang</span>
+            </div>
+            <div class="institution-strip">
+              <span>Digunakan pelajar &amp; profesional dari:</span>
+              <span class="inst-tag">Universitas Brawijaya</span>
+              <span class="inst-tag">UMM</span>
+              <span class="inst-tag">UNNES</span>
+              <span class="inst-tag">Kumamoto Univ.</span>
+              <span>dan 20+ institusi lainnya</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img
+              src="assets/hero-handbook.jpg"
+              alt="Meja belajar minimalis dengan buku panduan karir Jepang Shigoto Japan, pena hitam, dan tablet digital"
+            />
+          </div>
+          <div class="hero-module-strip" aria-label="Modul utama handbook">
+            <button type="button" class="module-chip" id="chip-kamus" data-scroll-target="kamus-section">
+              <div class="module-chip-top">
+                <span class="module-chip-jp">辞書</span>
+                <span class="module-chip-idx">01</span>
+              </div>
+              <div class="module-chip-title">Kamus Industri</div>
+              <div class="module-chip-sub">8 bidang &amp; cara baca</div>
+            </button>
+            <button type="button" class="module-chip" id="chip-interview" data-scroll-target="fitur-section">
+              <div class="module-chip-top">
+                <span class="module-chip-jp">面接</span>
+                <span class="module-chip-idx">02</span>
+              </div>
+              <div class="module-chip-title">Interview Guide</div>
+              <div class="module-chip-sub">Strategi &amp; pertanyaan</div>
+            </button>
+            <button type="button" class="module-chip" id="chip-email" data-scroll-target="email-demo-card">
+              <div class="module-chip-top">
+                <span class="module-chip-jp">連絡</span>
+                <span class="module-chip-idx">03</span>
+              </div>
+              <div class="module-chip-title">Email Bisnis 101</div>
+              <div class="module-chip-sub">Template siap salin</div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pain Points -->
+    <section class="section section--surface" id="kenapa-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            Mengapa Handbook Ini Dibuat
+            <span class="eyebrow-jp">課題</span>
+          </div>
+          <h2 class="section-title">Banyak pembelajar bahasa Jepang kesulitan belajar pada awal memulai karirnya</h2>
+          <p class="section-lead" style="margin-top: 0.9rem;">
+            Rata-rata pekerja di perusahaan Jepang yang menggunakan bahasa Jepang pasti mengalami proses pembelajaran panjang pada awal masuk bekerja. Tapi, tidak banyak orang bisa cepat beradaptasi.
+          </p>
+        </div>
+
+        <div class="quotes-grid">
+          <article class="quote-card">
+            <div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="quote-text">
+                Baru lulus kuliah, udah JLPT N3. Ternyata masuk kerja berasa dari 0 lagi. Beneran awam sama kosakata yang dipake di kantor.
+              </p>
+            </div>
+            <div class="quote-tag">Fresh Graduate · JLPT N3</div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="quote-text">
+                Baru lancar setelah 1 tahun kerja. Andai kantor sediain materi yang bisa dipelajari, harusnya bisa lebih cepat.
+              </p>
+            </div>
+            <div class="quote-tag">Adaptasi Tahun Pertama</div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="quote-text">
+                Managerku bilang aku kurang mengerti konteks pembahasan, jadi sering salah menginterpretasikan, padahal itu kosakata yang aku pahami di kampus.
+              </p>
+            </div>
+            <div class="quote-tag">Konteks &amp; Interpretasi</div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="quote-text">
+                Aku kerja di divisi Produksi, tiba-tiba diminta terjemahkan divisi Finance. Aku gak ngerti kosakata Finance sama sekali. Akhirnya banyak yang tidak tersampaikan.
+              </p>
+            </div>
+            <div class="quote-tag">Lintas Divisi · Produksi → Finance</div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="quote-text">
+                Sudah 4 bulan kerja, ternyata gap skillku sangat jauh. Banyak kosakata yang gak aku ngerti. Bolak-balik cek kamus.
+              </p>
+            </div>
+            <div class="quote-tag">Produktivitas Kerja</div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="quote-text">
+                Minggu depan interview kerja. Gimana caranya ya? Aku harus ngapain aja ya? Pertanyaannya kaya gimana? Bingung!!
+              </p>
+            </div>
+            <div class="quote-tag">Persiapan Interview</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section" id="fitur-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            Fitur &amp; Materi Utama
+            <span class="eyebrow-jp">内容</span>
+          </div>
+          <h2 class="section-title">Semua bekal praktis dalam satu handbook yang terus diperbarui</h2>
+          <p class="section-lead" style="margin-top: 0.8rem;">
+            Disusun dari pengalaman nyata di lantai produksi, kantor manajemen, rumah sakit di Jepang, hingga industri teknologi dan keuangan.
+          </p>
+        </div>
+
+        <div class="features-layout">
+          <!-- Wide feature: Interview -->
+          <article class="feature-card feature-card--wide">
+            <div>
+              <div class="feature-card-meta">
+                <span class="feature-index">MODUL 01 · INTERVIEW</span>
+                <span class="feature-kanji">面接対策</span>
+              </div>
+              <h3 style="margin-top: 0.7rem;">Referensi tempat mencari dan cara mempersiapkan interview dengan baik</h3>
+              <p style="margin-top: 0.7rem;">
+                Pelajari jenis pekerjaan, etika saat sesi wawancara, daftar pertanyaan umum beserta arah jawaban yang disukai perusahaan Jepang, hingga persiapan perkenalan diri agar tampil menonjol dibanding kandidat lain.
+              </p>
+              <div style="margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                <button type="button" class="btn btn-dark btn-sm" id="btn-view-loker-inline" data-nav-view="loker">
+                  Lihat Loker Pilihan
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-open-sample-interview" data-open-modal="sample">
+                  Coba Checklist Sample
+                </button>
+              </div>
+            </div>
+            <div class="feature-photo">
+              <img src="assets/interview-prep.jpg" alt="Perlengkapan persiapan interview perusahaan Jepang seperti tempat kartu nama meishi dan portofolio" />
+            </div>
+          </article>
+
+          <!-- Feature: Soft Skill -->
+          <article class="feature-card">
+            <div class="feature-card-meta">
+              <span class="feature-index">MODUL 02 · SOFT SKILL</span>
+              <span class="feature-kanji">能力向上</span>
+            </div>
+            <h3>Tingkatkan Soft Skill</h3>
+            <p>
+              Pahami potensi dan kembangkan kemampuan dalam berkomunikasi, interpretasi rapat lintas divisi, manajemen ekspektasi atasan Jepang, serta kerja lebih cepat dengan referensi penulisan email berbantuan AI.
+            </p>
+            <button type="button" class="feature-action-link" id="btn-link-sample-softskill" data-open-modal="sample">
+              Pelajari isi modul →
+            </button>
+          </article>
+
+          <!-- Feature: Book Recommendations -->
+          <article class="feature-card">
+            <div class="feature-card-meta">
+              <span class="feature-index">MODUL 03 · REFERENSI</span>
+              <span class="feature-kanji">推奨図書</span>
+            </div>
+            <h3>Rekomendasi buku terbaik belajar bahasa Jepang</h3>
+            <p>
+              Lihat kurasi referensi buku belajar pilihan dari tingkat dasar hingga ahli untuk memperkuat tata bahasa, keigo, dan komunikasi profesional (referensi judul fisik resmi, bukan PDF bajakan).
+            </p>
+            <div class="feature-photo" style="margin-top: 0.4rem;">
+              <img src="assets/japanese-books.jpg" alt="Tumpukan buku referensi bahasa Jepang di atas rak kayu oak" />
+            </div>
+          </article>
+
+          <!-- Wide interactive Email Bisnis 101 -->
+          <article class="feature-card feature-card--wide" id="email-demo-card">
+            <div>
+              <div class="feature-card-meta">
+                <span class="feature-index">MODUL 04 · EMAIL BISNIS 101</span>
+                <span class="feature-kanji">ビジネスメール</span>
+              </div>
+              <h3 style="margin-top: 0.7rem;">Email Bisnis 101 — Pahami konteks &amp; copy-paste template</h3>
+              <p style="margin-top: 0.7rem;">
+                Tidak perlu bingung memikirkan salam pembuka, penggunaan <em>keigo</em>, atau penutup email yang sopan. Pilih skenario, pahami nuansa bahasanya, lalu salin dan sesuaikan langsung dengan kebutuhan kerjamu.
+              </p>
+              <div style="margin-top: 1.4rem;">
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-email">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  Salin Template Ini
+                </button>
+              </div>
+            </div>
+
+            <div class="email-demo" aria-live="polite">
+              <div class="email-demo-tabs" role="tablist" aria-label="Contoh template email bisnis">
+                <button type="button" class="email-tab active" role="tab" aria-selected="true" data-email-id="confirm">
+                  Konfirmasi Jadwal
+                </button>
+                <button type="button" class="email-tab" role="tab" aria-selected="false" data-email-id="delay">
+                  Info Keterlambatan
+                </button>
+                <button type="button" class="email-tab" role="tab" aria-selected="false" data-email-id="leave">
+                  Pengajuan Cuti
+                </button>
+              </div>
+              <div class="email-demo-body">
+                <div class="email-subject-row">
+                  <div>
+                    <span class="email-subject-label">SUBJEK EMAIL (件名)</span>
+                    <div class="email-subject jp" id="email-subject"></div>
+                  </div>
+                </div>
+                <pre class="email-pre" id="email-body"></pre>
+                <div class="email-note" id="email-note"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature: Lifetime Updates -->
+          <article class="feature-card feature-card--wide" style="background: var(--bg-subtle);">
+            <div>
+              <div class="feature-card-meta">
+                <span class="feature-index">MODUL 05 · UPDATE SELAMANYA</span>
+                <span class="feature-kanji">随時更新</span>
+              </div>
+              <h3 style="margin-top: 0.7rem;">Dapatkan update materi secara berkala, selamanya. Request sesuai kebutuhanmu.</h3>
+              <p style="margin-top: 0.7rem;">
+                Dunia kerja terus berkembang. Pengguna akses Premium dapat mengajukan permintaan penambahan kosakata industri atau topik tertentu agar handbook selalu relevan dengan kondisi di lapangan.
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.85rem; align-items: flex-start;">
+              <button type="button" class="btn btn-primary" id="btn-request-topic" data-open-modal="request">
+                Request Materi atau Kosakata
+              </button>
+              <span style="font-size: 0.84rem; color: var(--text-muted);">
+                Contoh permintaan: istilah logistik pelabuhan, audit ISO, terminologi manufaktur EV, atau frasa rapat IT.
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Kamus Preview -->
+    <section class="section section--surface" id="kamus-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            Database Kosakata Interaktif
+            <span class="eyebrow-jp">専門用語辞書</span>
+          </div>
+          <h2 class="section-title">Berkomunikasi seperti seorang praktisi</h2>
+          <p class="section-lead" style="margin-top: 0.8rem;">
+            Hemat waktumu mencari kosakata dan penjelasannya. Filter berdasarkan 8 bidang industri dan klik istilah untuk melihat cara baca, konteks pemakaian, serta contoh kalimat nyata.
+          </p>
+        </div>
+
+        <div class="kamus-toolbar">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="kamus-search"
+              class="search-input"
+              placeholder="Cari kanji, kana, romaji, atau arti bahasa Indonesia..."
+              aria-label="Cari kosakata teknis"
+            />
+          </div>
+
+          <div class="industry-tabs" id="industry-tabs" role="tablist" aria-label="Filter bidang industri">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="kamus-grid" id="kamus-grid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="kamus-footer-bar">
+          <div style="font-size: 0.9rem; color: var(--text-secondary);">
+            Menampilkan <strong id="kamus-count" style="color: var(--text-primary);">0</strong> contoh kosakata preview. Database Premium mencakup ratusan entri lintas industri dengan update selamanya.
+          </div>
+          <button type="button" class="btn btn-dark btn-sm" id="btn-unlock-kamus" data-open-checkout="premium">
+            Buka Akses Database Lengkap
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study Spotlight -->
+    <section class="section section--ink" id="project-section">
+      <div class="container case-grid">
+        <div class="case-photo">
+          <img
+            src="assets/tokyo-expo-project.jpg"
+            alt="Pamflet pameran teknis dwibahasa dan lembar spesifikasi di meja kerja kayu untuk proyek penerjemahan Tokyo"
+          />
+        </div>
+
+        <div>
+          <div class="eyebrow" style="color: hsl(357, 85%, 70%);">
+            Studi Kasus Nyata
+            <span class="eyebrow-jp" style="color: var(--text-inverse-muted); border-color: var(--border-ink);">実例</span>
+          </div>
+          <h2 class="section-title">
+            Database kosakata Shigoto Japan membantu proses penerjemahan lebih cepat dan akurat
+          </h2>
+          <div class="case-stat">
+            <span class="case-stat-num">60%</span>
+            <span class="case-stat-label">
+              kosakata teknis sudah tersedia langsung di database Shigoto Japan saat proyek berlangsung
+            </span>
+          </div>
+          <p class="section-lead" style="margin-bottom: 1.25rem;">
+            Saat menerjemahkan dokumen dan pamflet dari perusahaan Taiwan untuk keperluan pameran teknologi di Tokyo, 60% kosakata sudah tersedia di database kosakata. Hal tersebut membantu penerjemahan jauh lebih cepat dibanding mencari informasi kosakata satu per satu secara manual di internet.
+          </p>
+          <div class="case-meta-line">
+            PROJECT : Terjemah Dokumen, Pamflet, dan Presentasi · Pameran Teknologi Tokyo
+          </div>
+          <button type="button" class="btn btn-inverse" id="btn-case-buy" data-open-checkout="premium">
+            Beli Akses e-Book
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience -->
+    <section class="section" id="audience-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">
+            Untuk Siapa
+            <span class="eyebrow-jp">対象者</span>
+          </div>
+          <h2 class="section-title">Buku ini cocok untuk siapa saja?</h2>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card">
+            <span class="audience-num">01 / PELAJAR</span>
+            <h3>Pelajar / Mahasiswa</h3>
+            <ul class="audience-list">
+              <li>Pelajar atau mahasiswa yang sedang mempersiapkan diri bekerja di perusahaan Jepang.</li>
+              <li>Pelajar LPK yang mempersiapkan diri sebelum berangkat ke Jepang.</li>
+            </ul>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-num">02 / PENGAJAR</span>
+            <h3>Guru / Pengajar</h3>
+            <ul class="audience-list">
+              <li>Pengajar di LPK yang membimbing siswa dari berbagai bidang industri.</li>
+              <li>Pengajar yang menyampaikan materi kesiapan dunia kerja kepada siswa.</li>
+            </ul>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-num">03 / FREELANCE</span>
+            <h3>Freelancer</h3>
+            <ul class="audience-list">
+              <li>Freelancer penerjemah atau interpreter yang sering menangani proyek lintas industri.</li>
+            </ul>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-num">04 / PROFESIONAL</span>
+            <h3>Pekerja Profesional</h3>
+            <ul class="audience-list">
+              <li>Pekerja berpengalaman yang ingin menguasai terminologi Jepang secara teknis.</li>
+              <li>Pekerja yang akan berangkat ke Jepang dan perlu memahami kosakata industrinya.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--surface" id="harga-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">
+            Investasi Sekali Bayar
+            <span class="eyebrow-jp">料金プラン</span>
+          </div>
+          <h2 class="section-title">Pilih akses yang sesuai dengan kebutuhanmu</h2>
+          <p class="section-lead" style="margin-top: 0.75rem;">
+            Coba versi gratis terlebih dahulu, atau miliki akses penuh seumur hidup lengkap dengan seluruh pembaruan materi.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free Sample -->
+          <article class="price-card">
+            <div class="price-tier-row">
+              <span class="price-tier">Sample**</span>
+            </div>
+            <div class="price-amount-block">
+              <span class="price-strike" style="visibility: hidden;">Rp 0</span>
+              <div class="price-value">Gratis</div>
+            </div>
+            <p class="price-desc">
+              Terbatas 50 kosakata terminologi di bidang manufacturing dan dokumen dasar persiapan mencari kerja.
+            </p>
+            <ul class="price-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>50 kosakata terminologi manufacturing</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Dokumen persiapan mencari kerja</span>
+              </li>
+              <li style="color: var(--text-muted);">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--text-muted);"><path d="M18 6 6 18M6 6l12 12" /></svg>
+                <span>Tidak mendapatkan update materi</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-block" id="btn-price-sample" data-open-modal="sample">
+              Coba Sample
+            </button>
+            <p class="price-footnote">**Tidak mendapatkan update materi berkala.</p>
+          </article>
+
+          <!-- Premium -->
+          <article class="price-card price-card--featured">
+            <div class="price-tier-row">
+              <span class="price-tier">Premium</span>
+              <span class="price-pill">Paling Populer</span>
+            </div>
+            <div class="price-amount-block">
+              <span class="price-strike">Rp 300.000</span>
+              <div class="price-value">Rp 125.000</div>
+            </div>
+            <p class="price-desc">
+              Dapat semua materi lengkap lintas 8 bidang industri, strategi interview, email 101, dan update selamanya.
+            </p>
+            <ul class="price-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Database penuh 8 bidang industri + cara baca</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Strategi interview &amp; template Email Bisnis 101</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Akses seumur hidup + update materi berkala</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Bisa request kosakata sesuai kebutuhan kerja</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" id="btn-price-premium" data-open-checkout="premium">
+              Beli Lifetime Akses
+            </button>
+            <p class="price-footnote">Sekali bayar tanpa biaya langganan bulanan.</p>
+          </article>
+
+          <!-- Student -->
+          <article class="price-card">
+            <div class="price-tier-row">
+              <span class="price-tier">Pelajar*</span>
+              <span class="badge-mini">Diskon Pelajar</span>
+            </div>
+            <div class="price-amount-block">
+              <span class="price-strike">Rp 300.000</span>
+              <div class="price-value">Rp 55.000</div>
+            </div>
+            <p class="price-desc">
+              Membantu pelajar aktif (SMA/K, Universitas, Vokasi, dan LPK) mempersiapkan diri sebelum masa kelulusan dengan biaya terjangkau.
+            </p>
+            <ul class="price-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Seluruh materi akses Premium</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Update materi berkala selamanya</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                <span>Khusus SMA/K, Mahasiswa, Vokasi &amp; LPK</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-dark btn-block" id="btn-price-student" data-open-checkout="student">
+              Kirim Kartu Pelajar ke Admin
+            </button>
+            <p class="price-footnote">*Wajib kirimkan bukti pelajar aktif melalui WhatsApp.</p>
+          </article>
+        </div>
+
+        <div class="payment-strip">
+          <span>Pembayaran yang tersedia:</span>
+          <span class="payment-badge">QRIS</span>
+          <span class="payment-badge">BCA / Mandiri / BRI</span>
+          <span class="payment-badge">GoPay / OVO / DANA</span>
+          <span>dan lainnya</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loker Teaser Banner -->
+    <section class="section" style="padding-bottom: 0;">
+      <div class="container">
+        <div class="loker-banner">
+          <div>
+            <div class="eyebrow" style="margin-bottom: 0.45rem;">
+              Loker Jepang
+              <span class="badge-mini">New</span>
+            </div>
+            <h3>Lihat Rekomendasi Lowongan Kerja</h3>
+            <p>Dapatkan rekomendasi lowongan kerja pilihan dari Shigoto Japan untuk pembicara bahasa Jepang, setiap minggu.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="btn-banner-loker" data-nav-view="loker">
+            Lihat Semua Loker →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">
+            FAQ
+            <span class="eyebrow-jp">よくある質問</span>
+          </div>
+          <h2 class="section-title">Pertanyaan yang sering ditanyakan</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contributors & Testimonial -->
+    <section class="section section--surface" id="kontributor-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            Disusun Oleh Praktisi
+            <span class="eyebrow-jp">執筆者</span>
+          </div>
+          <h2 class="section-title">Kontributor Profesional</h2>
+        </div>
+
+        <div class="contributors-grid">
+          <article class="contrib-card">
+            <div class="contrib-head">
+              <div class="contrib-monogram" aria-hidden="true">DA</div>
+              <div>
+                <h3 class="contrib-name">Denny Al Farisi</h3>
+                <span class="contrib-badge">JLPT N2 · Founder</span>
+              </div>
+            </div>
+            <div class="contrib-details">
+              <div>
+                <span class="contrib-label">Pendidikan</span>
+                S1 Pendidikan Bahasa Jepang Universitas Brawijaya &amp; Exchange Student Kumamoto University, Jepang.
+              </div>
+              <div>
+                <span class="contrib-label">Pekerjaan</span>
+                Ex-Factory Manager Personal Assistant dan Japanese Interpreter di YANMAR. Sekarang sebagai Product Designer.
+              </div>
+            </div>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contrib-link"
+              id="link-contrib-denny"
+            >
+              LinkedIn ↗︎
+            </a>
+          </article>
+
+          <article class="contrib-card">
+            <div class="contrib-head">
+              <div class="contrib-monogram" aria-hidden="true">SA</div>
+              <div>
+                <h3 class="contrib-name">Santi</h3>
+                <span class="contrib-badge">JLPT N2 · Healthcare</span>
+              </div>
+            </div>
+            <div class="contrib-details">
+              <div>
+                <span class="contrib-label">Pendidikan</span>
+                S1 Perawat, Sertifikasi Profesi Perawat di Universitas Muhammadiyah Malang.
+              </div>
+              <div>
+                <span class="contrib-label">Pekerjaan</span>
+                Tokuteigino-Kaigo di Hakodate, Jepang. Sekarang sebagai Perawat di Rumah Sakit di Indonesia.
+              </div>
+            </div>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contrib-link"
+              id="link-contrib-santi"
+            >
+              LinkedIn ↗︎
+            </a>
+          </article>
+
+          <article class="contrib-card">
+            <div class="contrib-head">
+              <div class="contrib-monogram" aria-hidden="true">PM</div>
+              <div>
+                <h3 class="contrib-name">Prasaja Mukti</h3>
+                <span class="contrib-badge">Finance · Content</span>
+              </div>
+            </div>
+            <div class="contrib-details">
+              <div>
+                <span class="contrib-label">Pendidikan</span>
+                S1 Pendidikan Bahasa Jepang Universitas Negeri Semarang.
+              </div>
+              <div>
+                <span class="contrib-label">Pekerjaan</span>
+                Profesional Product Writer in Financial Industry.
+              </div>
+            </div>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contrib-link"
+              id="link-contrib-prasaja"
+            >
+              LinkedIn ↗︎
+            </a>
+          </article>
+        </div>
+
+        <div class="callout-contrib">
+          <p>
+            Shigoto Japan selalu berusaha untuk menyediakan informasi terbaik bagi masyarakat Indonesia yang tertarik bekerja di perusahaan Jepang. Kami membuka kesempatan kontribusi dari individu yang memiliki pengalaman dan keahlian di berbagai industri. Ingin menjadi kontributor?
+          </p>
+          <button type="button" class="btn btn-secondary" id="btn-become-contributor" data-open-modal="contributor">
+            Hubungi admin untuk detail
+          </button>
+        </div>
+
+        <figure class="testimonial-spotlight">
+          <blockquote class="testimonial-quote">
+            “Bukunya sangat membantu untuk lulusan yang baru bekerja, terutama ke perusahaan Jepang. Bahkan, non-Japanese speaker bisa dengan mudah memahaminya karena ada cara bacanya.”
+          </blockquote>
+          <figcaption>
+            <div class="testimonial-author">Sakanata Afidata</div>
+            <div class="testimonial-role">Japanese Speaker — Divisi Purchasing (YANMAR)</div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       VIEW 2: LOKER JEPANG
+       ====================================================================== -->
+  <main id="view-loker" class="view-panel" aria-label="Lowongan Kerja Jepang">
+    <section class="loker-hero">
+      <div class="container">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-back-handbook" data-nav-view="handbook" style="margin-bottom: 1rem; padding-left: 0;">
+          ← Kembali ke Handbook
+        </button>
+        <div class="eyebrow">
+          Loker Jepang Pilihan
+          <span class="eyebrow-jp">求人情報</span>
+        </div>
+        <h2 class="section-title">Rekomendasi Lowongan Kerja Pembicara Bahasa Jepang</h2>
+        <p class="section-lead" style="margin-top: 0.7rem;">
+          Kurasi mingguan peluang karir di perusahaan Jepang di Indonesia maupun penempatan langsung di Jepang.
+        </p>
+
+        <div class="loker-filters">
+          <div class="search-box" style="flex: 1; min-width: 240px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="loker-search"
+              class="search-input"
+              placeholder="Cari posisi, perusahaan, atau lokasi..."
+              aria-label="Cari lowongan kerja"
+            />
+          </div>
+          <select id="loker-filter-model" class="filter-select" aria-label="Filter model kerja">
+            <option value="all">Semua Model Kerja</option>
+            <option value="Full WFO">Full WFO</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="On-site (Jepang)">On-site (Jepang)</option>
+          </select>
+          <select id="loker-filter-jlpt" class="filter-select" aria-label="Filter level JLPT">
+            <option value="all">Semua Level JLPT</option>
+            <option value="N1">JLPT N1</option>
+            <option value="N2">JLPT N2</option>
+            <option value="N3">JLPT N3</option>
+            <option value="N4">JLPT N4</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="loker-list-section">
+      <div class="container">
+        <div class="loker-meta-count" id="loker-count"></div>
+        <div class="jobs-grid" id="jobs-grid">
+          <!-- Populated by app.js -->
+        </div>
+        <div class="loker-note">
+          <strong>Catatan:</strong> Beberapa posisi referensi di atas (seperti DYM Medical Clinic dan FPT Software Indonesia) merujuk pada arsip lowongan yang pernah dimuat Shigoto Japan. Saat melamar, jangan lupa: <em>*Beritahu perekrut kalau kamu dapat loker ini dari Shigoto Japan.</em>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="36" height="36" rx="7" fill="#C42029" />
+              <path d="M12.5 9.5L9.5 18.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M11.6 14.5V26.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M16.5 15.5H26.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M21.5 10V25" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M15.5 25H27" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name" style="color: #fff;">Shigoto Japan</span>
+              <span class="brand-sub" style="color: var(--text-inverse-muted);">Partner Kerjamu di Perusahaan Jepang</span>
+            </div>
+          </div>
+          <p class="footer-brand-desc">
+            Designed by Indonesian Japanese speaker to provide actionable and high-value learning resource for professionals and learners preparing to work in Japanese companies.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Handbook</h4>
+          <ul>
+            <li><a href="#kenapa-section" data-scroll-target="kenapa-section">Kenapa buku ini dibuat?</a></li>
+            <li><a href="#fitur-section" data-scroll-target="fitur-section">Fitur dan layanan</a></li>
+            <li><a href="#harga-section" data-scroll-target="harga-section">Coba gratis / beli akses</a></li>
+            <li><button type="button" data-open-modal="request">Request materi baru</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ekosistem</h4>
+          <ul>
+            <li>
+              <button type="button" data-nav-view="loker">
+                Loker Jepang <span class="badge-mini">New</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-open-modal="contributor">Menjadi Kontributor</button>
+            </li>
+            <li>
+              <span style="color: var(--text-inverse-muted); font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.45rem;">
+                1 on 1 Mentoring <span class="coming-soon">Soon</span>
+              </span>
+            </li>
+            <li>
+              <span style="color: var(--text-inverse-muted); font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.45rem;">
+                Forum Diskusi <span class="coming-soon">Soon</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bantuan</h4>
+          <ul>
+            <li><button type="button" data-open-modal="contact">Hubungi admin</button></li>
+            <li><a href="#faq-section" data-scroll-target="faq-section">Pertanyaan umum (FAQ)</a></li>
+            <li><button type="button" data-open-checkout="student">Verifikasi kartu pelajar</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>All rights reserved © 2025–2026 Shigoto Japan.</span>
+        <span>Shigoto Japan — Another Indonesian Makers.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Reusable Modal Backdrop
+       ====================================================================== -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog" id="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Tutup jendela">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
